@@ -1,0 +1,6 @@
+@Wahi_khata_HostAddress = http://localhost:5165
+
+GET {{Wahi_khata_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
